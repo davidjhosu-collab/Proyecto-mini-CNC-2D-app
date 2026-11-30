@@ -1,0 +1,58 @@
+{
+  "selected_tool": "Broca 1.0 mm",
+  "spin_up_dwell_sec": 2.0,
+  "work_width_mm": 8.8903564453125,
+  "work_height_mm": 7.7255859375,
+  "screw_pitch_mm": 1.35,
+  "last_port": "COM14",
+  "last_baud": 115200,
+  "spindle_safety_max_pwm": 100,
+  "stepper_speed_percent": 46,
+  "step_delay_us": 4759,
+  "last_machine_pos": [
+    0.0,
+    0.0
+  ],
+  "work_origin_x": 0.0,
+  "work_origin_y": 0.0,
+  "safety_margin_mm": 0.0,
+  "safe_zone_width_mm": 8.89,
+  "safe_zone_height_mm": 7.1,
+  "rotation_deg": 0.0,
+  "scale_pct": 100.0,
+  "pause_between_paths": false,
+  "axis_limits": {
+    "x_max_deg": 2370.0,
+    "x_max_mm": 8.8903564453125,
+    "x_max_steps": 13487,
+    "y_max_deg": 2060.0,
+    "y_max_mm": 7.7255859375,
+    "y_max_steps": 11720
+  },
+  "tools": {
+    "Broca 1.0 mm": {
+      "name": "Broca 1.0 mm",
+      "diameter_mm": 1.0,
+      "spindle_pwm": 255,
+      "feedrate_xy": 70.0
+    },
+    "Broca 1.5 mm": {
+      "name": "Broca 1.5 mm",
+      "diameter_mm": 1.5,
+      "spindle_pwm": 245,
+      "feedrate_xy": 100.0
+    },
+    "Broca 2.5 mm": {
+      "name": "Broca 2.5 mm",
+      "diameter_mm": 2.5,
+      "spindle_pwm": 220,
+      "feedrate_xy": 130.0
+    },
+    "Personalizada": {
+      "name": "Personalizada",
+      "diameter_mm": 1.0,
+      "spindle_pwm": 255,
+      "feedrate_xy": 80.0
+    }
+  }
+}

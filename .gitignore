@@ -1,0 +1,39 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+ENV/
+
+# Caché y bytecode de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Compilaciones y empaquetados (PyInstaller / setuptools)
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Archivos temporales de sistema operativo e IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Archivos temporales generados por pruebas unitarias
+test_config.json
+test_cfg_tmp.json
+test_diseño_árbol_cnc.png
+*.bak
+
+# Mantener explícitamente recursos clave del proyecto
+!assets/cnc_icon.ico
+!assets/cnc_icon.png
+!cnc_fresado_controller/*.ino
+!config.json
+!docs/

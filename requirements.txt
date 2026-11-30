@@ -1,0 +1,6 @@
+PyQt6>=6.5.0
+pyqtgraph>=0.13.3
+pyserial>=3.5
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
